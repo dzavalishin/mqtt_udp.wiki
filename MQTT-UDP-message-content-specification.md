@@ -39,12 +39,14 @@ Each item is a JSON:
 * Item type (`int`: integer, `num`: numeric, `str`: string)
 
 Example:
-`{
+```json
+{
   "item": {
     "name": "pin1",
     "type": "int"
   }
-}`
+}
+```
 
 ### Get item limits or value list
 
@@ -55,14 +57,17 @@ Returns a JSON with fields
 
 Examples:
 
-`{
+```json
+{
   "limits": {
     "min": "3.0",
     "max": "5.0"
   }
-}`
+}
+```
 
-`{
+```json
+{
   "limits": {
     "list": [
       "off",
@@ -70,7 +75,8 @@ Examples:
       "on"
     ]
   }
-}`
+}
+```
 
 ### Get item value
 
@@ -94,7 +100,8 @@ Nodes that have unique MAC address can be distinguished by it. If more than one 
 
 Example:
 
-`{
+```json
+{
   "addr": {
     "mac": "02:A0:23:39:15:01",
     "IP": "192.168.0.33",
@@ -102,4 +109,5 @@ Example:
     "gate": "192.168.0.1",
     "id": "07:00:00:12:21:A6:87:01"
   }
-}`
+}
+```
