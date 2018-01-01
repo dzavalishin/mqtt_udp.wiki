@@ -4,6 +4,8 @@ MQTT/UDP tries to be compatible as far as it is possible with MQTT. Network byte
 
 [See MQTT 3.1.1 specfication ](http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html#_Toc398718013)
 
+Aside from UDP transport related modifications we add a (partial) [[MQTT/UDP message content specification]]
+
 ## Packet types
 
 ### Publish
