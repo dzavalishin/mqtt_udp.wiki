@@ -32,7 +32,7 @@ Endpoint should be able to report its name, protocol version and additional info
 
 **To be defined**
 
-Endpoint should be able to report and consume list of configuration records.
+Device supporting MQTT/UDP should be able to report and consume list of configuration records. Note that these topic names must not be broadcast, but sent with unicast UDP.
 
 Special topic names are defined for this pupose
 
@@ -44,6 +44,9 @@ Special topic names are defined for this pupose
 Not required by MQTT/UDP, but handy:
 
 * `$SYS/node/addr/dns` - DNS server address. If not set up, default gateway address is used.
+* `$SYS/node/name` - Human-readable name of unit. `"Kichen climate control unit"`
+
+Possibly we should add also `$SYS/id/_<node-id>_/node/name` form to be used with broadcast too.
 
 ### Get list of configuration items
 
