@@ -46,9 +46,15 @@ UDP is usually assumed to be not reliable, but consider this. With network packe
 
 On some systems size of UDP datagram is limited. On others UDP packets will be broken in a few IP packets and reliability will be lower.
 
-[[If you want to help MQTT/UDP project]]
+### More than one listener per computer
+
+It is impossible to listen to one port in more than one program on each computer, so MQTT/UDP is a protocol for communicating between devices, not programs. If one device runs more than one program only one of them can be a reciever andm possibly, can share data to others by local means. Btw. Do we need DBus integration?
+
 
 ## See also
 
+* [[If you want to help MQTT/UDP project]]
+* [[MQTT/UDP protocol specification]]
+* [[MQTT/UDP message content specification]]
 * [MQTT/UDP Topologies](https://github.com/dzavalishin/mqtt_udp/blob/master/dox/Topologies.md)
 * [MQTT/485 proposal](https://github.com/dzavalishin/mqtt_udp/blob/master/dox/MQTT_485.md)
