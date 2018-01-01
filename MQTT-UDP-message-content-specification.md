@@ -34,6 +34,13 @@ Endpoint should be able to report its name, protocol version and additional info
 
 Endpoint should be able to report and consume list of configuration records.
 
+Special topic names are defined for this pupose
+
+* `$SYS/node/addr` - address/identity JSON record (must be JSON to set all fields atomically)
+* `$SYS/node/conf/<number>/info` - configuration item name/type JSON record
+* `$SYS/node/conf/<number>/limits` - configuration item value limits
+* `$SYS/node/conf/name` - configuration item value itself
+
 ### Get list of configuration items
 
 Each item is a JSON:
