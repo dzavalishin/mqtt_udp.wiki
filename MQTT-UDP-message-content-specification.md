@@ -41,6 +41,10 @@ Special topic names are defined for this pupose
 * `$SYS/node/conf/<number>/limits` - configuration item value limits
 * `$SYS/node/conf/name` - configuration item value itself
 
+Not required by MQTT/UDP, but handy:
+
+* `$SYS/node/addr/dns` - DNS server address. If not set up, default gateway address is used.
+
 ### Get list of configuration items
 
 Each item is a JSON:
