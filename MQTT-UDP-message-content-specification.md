@@ -32,3 +32,74 @@ Endpoint should be able to report its name, protocol version and additional info
 
 Endpoint should be able to report and consume list of configuration records.
 
+### Get list of configuration items
+
+Each item is a JSON:
+* Item name (hierarchical string, actual MQTT topic name for item)
+* Item type (`int`: integer, `num`: numeric, `str`: string)
+
+Example:
+`{
+  "item": {
+    "name": "pin1",
+    "type": "int"
+  }
+}`
+
+### Get item limits or value list
+
+Returns a JSON with fields 
+* `min`: minimal numeric value
+* `max`: maximal numeric value
+* `list`: array of strings representing possible string or numeric values to be used
+
+Examples:
+
+`{
+  "limits": {
+    "min": "3.0",
+    "max": "5.0"
+  }
+}`
+
+`{
+  "limits": {
+    "list": [
+      "off",
+      "3state",
+      "on"
+    ]
+  }
+}`
+
+### Get item value
+
+**Not finished**
+
+Just an direct addressed (not broadcast, but UDP packet sent to IP address) PUBACK-alike packet used as request?
+
+### Set item value
+
+**Not finished**
+
+Just an direct addressed (not broadcast, but UDP packet sent to IP address) PUBLISH packet?
+
+### Set device MAC/IP
+
+**Not finished**
+
+Some of the simplest devices have no unique MAC address, DHCP support and can not setup really unique addressing. It is more or less ok for MQTT/UDP itself for UDP broadcast will work even if no correct IP addressing is set up. But if we want to configure nodes, we must distinguish them.
+
+Nodes that have unique MAC address can be distinguished by it. If more than one node has same MAC address we need some other identifier. It is up to the node to supply one. Good idea of unique number source is Dallas DS2401 silicon serial number.
+
+Example:
+
+`{
+  "addr": {
+    "mac": "02:A0:23:39:15:01",
+    "IP": "192.168.0.33",
+    "mask": "255.255.255.0",
+    "gate": "192.168.0.1",
+    "id": "07:00:00:12:21:A6:87:01"
+  }
+}`
