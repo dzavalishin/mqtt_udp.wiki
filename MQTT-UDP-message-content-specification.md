@@ -1,5 +1,7 @@
 # MQTT/UDP message content
 
+This part is work in progress, no implementation exist.
+
 ## Maximum message length
 
 Taking in account usual MTU on Ethernet networks we should not use more than 1432 bytes per UDP packet. Taking away MQTT header and topic string length it gives maximum of 1427 bytes for topic and content. Supposing that reasonable topic length should not exceed 64 bytes (and topic is just ASCII characters), we can use max of 1363 bytes for data itself. 
