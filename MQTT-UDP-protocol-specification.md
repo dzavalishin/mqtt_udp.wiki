@@ -12,13 +12,22 @@ Aside from UDP transport related modifications we add a (partial) [[MQTT/UDP mes
 
 Current implementation uses only PUBLISH (0x30) packet type. Packet format is just the same as in MQTT. Flag bits as of now supposed to be zero.
 
+Details: [[Packet type: PUBLISH]]
+
+
 ### Connect/ConnAck
 
 Next version is supposed to use CONNECT/CONNACK packet types for device discovery and configuration purposes, and packet format will possibly differ from MQTT.
 
+Details: [[Packet type: CONNECT/CONNACK]]
+
 ### Ping
 
-PING packets must, suuposedly, be implemented too.
+PING packets must, suuposedly, be implemented too. Current code does not support it.
+
+PINGREQ packet can be broadcast to find all the MQTT/UDP parties in the network. PINGRESP must be sent back directly to requesters' address.
+
+Details: [[Packet type: PINGREQ/PINGRESP]]
 
 
 
