@@ -14,6 +14,11 @@ Current implementation uses only PUBLISH (0x30) packet type. Packet format is ju
 
 Details: [[Packet type: PUBLISH]]
 
+### Subscribe
+
+In MQTT/UDP is used to request party to publish topic right now.
+
+Details: [[Packet type: SUBSCRIBE]]
 
 ### Connect/ConnAck
 
