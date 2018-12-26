@@ -16,7 +16,7 @@ C, Java, Python 2, Python 3, Lua, tools
 
 ## Arduino
 
-Of course I did Arduino example. Send only yet, though.
+Of course I did an Arduino example. Send only yet, though.
 
 Max32 - C
 
