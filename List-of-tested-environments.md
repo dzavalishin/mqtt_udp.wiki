@@ -1,18 +1,27 @@
 # Here is what was tested already
 
+
+
+## Unix
+
+Raspberry PI - Python 2
+
+
+
+## Windows / Cygwin
+
+C, Java, Python 2, Python 3, Lua, tools
+
+
+
 ## Arduino
 
-Of course. Send only, though.
+Of course I did Arduino example. Send only yet, though.
 
 Max32 - C
 
 
 
-## Unix
+## CodeSys
 
-Raspberry PI - python
-
-## Windows / Cygwin
-
-C, Java, Python, tools
-
+Send only implementation for CodeSys 2.3 was written and tested with Owen PLK100.60 controller.
