@@ -17,6 +17,6 @@ Use F5 key or Display/Update menu item to start/stop UI update.
 
 ## Logging
 
-You can write incoming data to log file, see "File/Start log" menu or press Ctrl-O.
+You can write incoming data to log file, see "File/Start log" menu or press Ctrl-L.
 Note that F5 key stops logging too.
 
