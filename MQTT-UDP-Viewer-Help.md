@@ -1,5 +1,6 @@
-# MQTT/UDP Viewer Help
 MQTT/UDP Viewer is a desktop application written in Java and, consequently, it can run on any operating system.
+
+[[https://github.com/dzavalishin/mqtt_udp/blob/master/dox/TrafficViewerScreen_Dec2018.png|alt=ScreenShot]]
 
 ## Main UI
 
