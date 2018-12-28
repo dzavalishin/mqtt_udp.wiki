@@ -18,7 +18,7 @@ C, Java, Python 2, Python 3, Lua, tools
 
 Of course I did an Arduino example. Send only yet, though.
 
-Max32 - C
+Max32 arduino compatible unit - C language (See [arduino](https://github.com/dzavalishin/mqtt_udp/tree/master/arduino) directory)
 
 
 
