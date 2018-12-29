@@ -10,7 +10,7 @@ Aside from UDP transport related modifications we add a (partial) [[MQTT/UDP mes
 
 ### Publish
 
-Current implementation uses only PUBLISH (0x30) packet type. Packet format is just the same as in MQTT. Flag bits as of now supposed to be zero.
+Current implementation uses only PUBLISH (0x30) packet type. Packet format is just the same as in MQTT. Flag bits as of now supposed to be zero. It is possible though to use QoS flags as a request for destination to send PUBACK packet back to acknowledge communication. This way some more reliable communication can be established.
 
 Details: [[Packet type: PUBLISH]]
 
