@@ -48,7 +48,7 @@ On some systems size of UDP datagram is limited. On others UDP packets will be b
 
 ### More than one listener per computer
 
-It is impossible to listen to one port in more than one program on each computer, so MQTT/UDP is a protocol for communicating between devices, not programs. If one device runs more than one program only one of them can be a reciever andm possibly, can share data to others by local means. Btw. Do we need DBus integration?
+First version did not support this, but currently it is OK.
 
 
 ## See also
