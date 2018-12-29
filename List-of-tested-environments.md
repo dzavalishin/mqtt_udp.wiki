@@ -4,13 +4,18 @@
 
 ## Unix
 
-Raspberry PI - Python 2
-CentOS - Python 2.7.5, Python 3.6
+OS | Language
+---|----------------------
+Raspberry PI | Python 2
+CentOS | Python 2.7.5, Python 3.6
 
 
-## Windows / Cygwin
+## Windows
 
-C, Java, Python 2, Python 3, Lua, tools
+Env | Language
+---|----------------------
+Cygwin | C, Python 2, Python 3
+Standalone | Lua, Java, tools
 
 
 
