@@ -5,7 +5,7 @@
 ## Unix
 
 Raspberry PI - Python 2
-
+CentOS - Python 2.7.5, Python 3.6
 
 
 ## Windows / Cygwin
