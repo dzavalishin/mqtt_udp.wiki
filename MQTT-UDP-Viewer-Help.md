@@ -14,7 +14,7 @@ Lower part is a list of host IP addresses. It shows what hosts messages come fro
 
 ## Start/Stop.
 
-Use F5 key or Display/Update menu item to start/stop UI update.
+Use F5 key or Display/Update menu item to start/stop UI update. There's also a toolbar button: [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/start32.png]]
 
 ## Logging
 
@@ -27,18 +27,18 @@ By default viewer pings world. You can disable it with Send/Ping menu.
 
 # Topic Editor
 
-You can send data too from Topic editor screen, which is shown when you press yellow book toolbar button at the top right of main screen.
+You can send data too from Topic editor screen, which is shown when you press [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/content32.png]] toolbar button at the top right of main screen.
 
 [[https://github.com/dzavalishin/mqtt_udp/blob/master/dox/TrafficViewerScreen_Jan2019.png|alt=ScreenShot]]
 
-By default topic editor listens to incoming data and updates itself. If you want to change and send data turn off update first, press top right toolbar button with yellow lock.
+By default topic editor listens to incoming data and updates itself. If you want to change and send data turn off update first, press top right toolbar button [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/unlocked32.png]].
 
 Now double click on value to change and enter new data. Press leftmost button in the same row to send changed value to network.
 
-Next button with revolving green/red arrows sends SUBSCRIBE packet to ask some other node to PUBLISH its value for this topic.
+Next button [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/order32.png]] sends SUBSCRIBE packet to ask some other node to PUBLISH its value for this topic.
 
-Last button in a row, with keys, selects between broadcast or direct to host transmission. By defalut program broadcasts topic value, but if this button is pressed, value will be sent to IP address in **Host** column.
+Last button in a row, [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/keys32.png]], selects between broadcast or direct to host transmission. By defalut program broadcasts topic value, but if this button is pressed, value will be sent to IP address in **Host** column.
 
-Top left toolbar button with pencil lets you create new topic row.
+Top left toolbar button [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/tests32.png]] lets you create new topic row.
 
-Next to it is a topic search button.
+Next to it is a topic search button [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/analysis32.png]], press it to find topics in a long list.
