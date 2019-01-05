@@ -12,16 +12,30 @@ Middle part is a scrolling log of all incoming messages.
 
 Lower part is a list of host IP addresses. It shows what hosts messages come from.
 
-## Start/Stop.
+## File menu
 
-Use F5 key or Display/Update menu item to start/stop UI update. There's also a toolbar button: [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/start32.png]]
-
-## Logging
+### Logging
 
 You can write incoming data to log file, see "File/Start log" menu or press Ctrl-L.
 Note that F5 key stops logging too.
 
-## Ping
+## Display menu
+
+### Update
+
+Use F5 key or Display/Update menu item to start/stop UI update. There's also a toolbar button: [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/start32.png]]
+
+### Hosts view
+
+Show or hide host list section at screen bottom
+
+## Send menu
+
+### Replies
+
+By default application sends replies to incoming packets accordint to protocol specification. You can mute replies by unchecking this menu item. This is handy to debug what is going on without intervention.
+
+### Ping
 
 By default viewer pings world. You can disable it with Send/Ping menu.
 
