@@ -25,11 +25,14 @@ Used when we answer to some packet.
 
 Payload is 32 bit integer in network (big endian) byte order.
 
-### *s* - SHA256 signature
+### *s* - MD5 signature
 
 Signature covers all packet bytes that precede this record. 
 
 **NB!**
 Note that packet number or some other
-packet ID that is changing from packet to packet even when packet value is the same must precede
+packet ID that is changing from packet to packet even when packet value is the same must **precede**
 signature record!
+
+Record payload is **binary** signature (16 bytes), not hex string.
+
