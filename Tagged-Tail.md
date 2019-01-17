@@ -8,7 +8,7 @@ different way and carry extended information.
 
 Tagged Tail is a set of records added to classic MQTT/UDP packet.
 
-Each record is encoded as {length}{type}{content}, where length is variable length field (same as traditional MQTT packet length), type is one byte, and content is type specific.
+Each record is encoded as **{type}{length}{content}**, where length is variable length field (same as traditional MQTT packet length), type is one byte, and content is type specific.
 
 ## Types
 
