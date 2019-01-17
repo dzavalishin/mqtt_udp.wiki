@@ -6,6 +6,8 @@ MQTT/UDP tries to be compatible as far as it is possible with MQTT. Network byte
 
 Aside from UDP transport related modifications we add a (partial) [[MQTT/UDP message content specification]]
 
+There is possible addition to classic MQTT packet payload: [[Tagged Tail]]
+
 ## Packet types
 
 ### Publish
