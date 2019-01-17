@@ -19,6 +19,10 @@ without processing this record. It must be ignored.
 
 Mostly needed to make signature to be different for PUBLISH packets with the same value.
 
+### *r* - number of packet that we reply to
+
+Used when we answer to some packet.
+
 Payload is 32 bit integer in network (big endian) byte order.
 
 ### *s* - SHA256 signature
