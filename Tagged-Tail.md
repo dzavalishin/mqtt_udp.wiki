@@ -36,8 +36,19 @@ signature record!
 
 Record payload is **binary** signature (16 bytes), not hex string.
 
-### *t* - Time and date
+### *t* - Measure time and date
 
 **Preliminary**
 
+Time and date of moment when corresponding item was **measured**.
+
 Payload is 64 bit integer in network (big endian) byte order. Time and date encoded as number of 1 msec intervals since the Unix time_t zero (= time_t * 1000LL).
+
+### *p* - Protocol time and date
+
+**Preliminary**
+
+Time and date of moment when corresponding item was **sent** by origin.
+
+Payload is 64 bit integer in network (big endian) byte order. Time and date encoded as number of 1 msec intervals since the Unix time_t zero (= time_t * 1000LL).
+
