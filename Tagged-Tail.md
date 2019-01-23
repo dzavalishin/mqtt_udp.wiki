@@ -17,17 +17,17 @@ this record. It must be ignored.
 
 ### *n* - sequential packet number
 
-Mostly needed to make signature to be different for PUBLISH packets with the same value.
+Mostly needed to make signature to be different for PUBLISH packets with the same value. See Java ```TTR_PacketNumber``` class.
 
 ### *r* - number of packet that we reply to
 
-Used when we answer to some packet.
+Used when we answer to some packet. See Java ```TTR_ReplyTo``` class.
 
 Payload is 32 bit integer in network (big endian) byte order.
 
 ### *s* - MD5 signature
 
-Signature covers all packet bytes that precede this record. 
+Signature covers all packet bytes that precede this record. See Java ```TTR_Signature``` class.
 
 **NB!**
 Note that packet number or some other
@@ -40,7 +40,7 @@ Record payload is **binary** signature (16 bytes), not hex string.
 
 **Preliminary**
 
-Time and date of moment when corresponding item was **measured**.
+Time and date of moment when corresponding item was **measured**. See Java ```TTR_MeasureTimeDate``` class.
 
 Payload is 64 bit integer in network (big endian) byte order. Time and date encoded as number of 1 msec intervals since the Unix time_t zero (= time_t * 1000LL).
 
@@ -48,7 +48,7 @@ Payload is 64 bit integer in network (big endian) byte order. Time and date enco
 
 **Preliminary**
 
-Time and date of moment when corresponding item was **sent** by origin.
+Time and date of moment when corresponding item was **sent** by origin. See Java ```TTR_ProtocolTimeDate``` class.
 
 Payload is 64 bit integer in network (big endian) byte order. Time and date encoded as number of 1 msec intervals since the Unix time_t zero (= time_t * 1000LL).
 
