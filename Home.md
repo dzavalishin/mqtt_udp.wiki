@@ -53,7 +53,8 @@ First version did not support this, but currently it is OK.
 
 ## See also
 
-* [[List of tested environments]]
+* [[List of tested environments]] - hardware and software compatibility
+* [[Features and languages map]] - what features of MQTT/UDP are implemented in which language
 * [[If you want to help MQTT/UDP project]]
 * [[MQTT/UDP protocol specification]]
 * [[MQTT/UDP message content specification]]
