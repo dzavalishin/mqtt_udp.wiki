@@ -58,5 +58,6 @@ First version did not support this, but currently it is OK.
 * [[If you want to help MQTT/UDP project]]
 * [[MQTT/UDP protocol specification]]
 * [[MQTT/UDP message content specification]]
+* [[MQTT/UDP QoS model proposal]]
 * [MQTT/UDP Topologies](https://github.com/dzavalishin/mqtt_udp/blob/master/dox/Topologies.md)
 * [MQTT/485 proposal](https://github.com/dzavalishin/mqtt_udp/blob/master/dox/MQTT_485.md)
