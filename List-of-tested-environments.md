@@ -7,7 +7,8 @@
 OS | Language
 ---|----------------------
 Raspberry PI | Python 2
-CentOS | Python 2.7.5, Python 3.6
+CentOS | Python 2.7.5, Python 3.6, C
+MacOS | Java tools
 
 
 ## Windows
@@ -15,11 +16,12 @@ CentOS | Python 2.7.5, Python 3.6
 Env | Language
 ---|----------------------
 Cygwin | C, Python 2, Python 3
-Standalone | Lua, Java, tools
+MinGW | C (```make GLUE=mingw```)
+Standalone | Lua, Java, Java tools
 
 ## NodeMCU
 
-There are some examples in [lua/nodemcu](https://github.com/dzavalishin/mqtt_udp/tree/master/lang/lua/nodemcu) directory.
+There are examples in [lua/nodemcu](https://github.com/dzavalishin/mqtt_udp/tree/master/lang/lua/nodemcu) directory.
 
 Tested on Wemos D1 mini module.
 
@@ -28,6 +30,12 @@ Tested on Wemos D1 mini module.
 Of course I did an Arduino example. Send only yet, though.
 
 Max32 arduino compatible unit - C language (See [arduino](https://github.com/dzavalishin/mqtt_udp/tree/master/lang/arduino) directory)
+
+## AVR Atmega
+
+Env | Language
+---|----------------------
+Nut/OS | C (```make GLUE=nutos ARCH=atmega```), see [project](https://github.com/dzavalishin/smart-home-devices/tree/master/mmnet_mqt_udp_server).
 
 
 
