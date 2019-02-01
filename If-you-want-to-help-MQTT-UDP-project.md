@@ -28,8 +28,9 @@ For example, connector to OpenHAB seems to be an obvious need.
 
 Broadcast is not the best idea. Multicast is much better. But not as simple to work with. Still we need to move in this direction.
 
-## Help us with digital signature design
+## Help us with digital signature implementation
 
-It is very easy to spoof MQTT/UDP data. We need digital signature support to protect from that.
+It is very easy to spoof MQTT/UDP data. We need digital signature support to protect from that. 
+Java code is already supporting signature generation and check. We need it for the rest of lanuages.
 
 
