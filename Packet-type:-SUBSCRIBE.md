@@ -11,6 +11,6 @@ Ask senders to resend topic value
 
 * Packet type and flags: `0x82`
 * Remaining length (1-2 bytes)
-* **NO** Packet id (2 bytes)
+* **NO** Packet id
 * Topic length (2 bytes)
 * Topic name, UTF-8 string
