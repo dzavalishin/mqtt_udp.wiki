@@ -29,7 +29,15 @@ to corresponding topic.
 
 ## Configuration packets
 
-Device supporting MQTT/UDP should be able to report and consume list of configuration records. 
+### Passive mode configuration
+
+In this mode device is waiting passively to be asked for current configutation settings or
+for new configuration data.
+
+Device supporting this mode should be able to report and consume list of configuration records. 
+
+See Java ru.dz.mqtt_udp.config.Controller class and C module mqtt_udp_rconfig.c for implementation.
+Also there is a sample [project for atmega](https://github.com/dzavalishin/smart-home-devices/tree/master/mmnet_mqt_udp_server) impementing this mode.
 
 Special topic names are defined for this pupose
 
@@ -39,7 +47,9 @@ Special topic names are defined for this pupose
 * `$SYS/conf/{MAC}/node/name` - Human-readable name of unit. `"Kichen climate control unit"
 * `$SYS/conf/{MAC}/node/ver` - Software version and build time
 
-## Communications example
+Where {MAC} is MAC address hex string.
+
+### Communications example
 
 ```
 C: Configuration tool
@@ -60,3 +70,5 @@ N: PUBLISH $SYS/conf/020032763474/topic/outdoort = sensors/temp/outdoor
 N: PUBLISH sensors/temp/outdoor = 23.8
 N: PUBLISH lightness/outdoor = 122
 ```
+
+### Active mode configuration
