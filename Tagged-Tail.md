@@ -14,21 +14,22 @@ Each record is encoded as **{type}{length}{content}**, where length is variable 
 
 Here is PUBLISH packet with TT byte by byte:
 
-Position (Dec) | Description | Data (Hex)
----|---|---
-00 | packet type byte | 0x30
-01 | packet payload len (excl TTRs) | 0x10
-02 | topic len byte (hi) | 0x00
-03 | topic len byte (lo) | 0x08
-04-11 | topic string | ...
-12-19 | value string | ...
-20 | 1st TTR type | 'n'
-21 | 1st TTR len | 0x04
-22-25 | packet number | ...
-26 | 2nd TTR type | 'p'
-27 | 2nd TTR len | 0x08
-28-35 | 8 byte time | ...
+Position (Dec) | Description | Data (Hex) | Comment
+---|---|---|---
+00 | packet type byte | 0x30 | Low byte is flags
+01 | packet payload len (excl TTRs) | 0x10 | Can take >= 1 byte
+02 | topic len byte (hi) | 0x00 | payload start
+03 | topic len byte (lo) | 0x08 |
+04-11 | topic string | ... |
+12-19 | value string | ... | last payload field
+20 | 1st TTR type | 'n' | TTR start
+21 | 1st TTR len | 0x04 | Can take >= 1 byte
+22-25 | packet number | ... |
+26 | 2nd TTR type | 'p' | TTR start
+27 | 2nd TTR len | 0x08 | Can take >= 1 byte
+28-35 | 8 byte time | ... |
 
+Full length is defined by UDP packet size.
 
 ## Types
 
