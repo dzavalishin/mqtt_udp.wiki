@@ -15,3 +15,4 @@ Ask senders to resend topic value
 * **NO** Packet id
 * Topic length (2 bytes)
 * Topic name, UTF-8 string
+* Possible [[Tagged Tail]]
