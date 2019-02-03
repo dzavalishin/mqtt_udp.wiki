@@ -1,5 +1,6 @@
 Packet format is mostly the same as in MQTT, but:
 
+* No packet ID variable header
 * Only one topic per packet is allowed
 * Requested QoS is ignored
 
