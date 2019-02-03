@@ -6,9 +6,29 @@ is not really needed when we decode packet contents.
 But it can be used to mark end of packet encoded accordiong to classic MQTT and rest of the packet can be encoded in 
 different way and carry extended information.
 
-Tagged Tail is a set of records added to classic MQTT/UDP packet.
+Tagged Tail is a set of records (TTRs) added to classic MQTT/UDP packet.
 
 Each record is encoded as **{type}{length}{content}**, where length is variable length field (same as traditional MQTT packet length), type is one byte, and content is type specific. Value of length field is length of content field only.
+
+## Example
+
+Here is PUBLISH packet with TT byte by byte:
+
+Position (Dec) | Description | Data (Hex)
+---|---|---
+00 | packet type byte | 0x30
+01 | packet payload len (excl TTRs) | 0x10
+02 | topic len byte (hi) | 0x00
+03 | topic len byte (lo) | 0x08
+04-11 | topic string | ...
+12-19 | value string | ...
+20 | 1st TTR type | 'n'
+21 | 1st TTR len | 0x04
+22-25 | packet number | ...
+26 | 2nd TTR type | 'p'
+27 | 2nd TTR len | 0x08
+28-35 | 8 byte time | ...
+
 
 ## Types
 
@@ -16,6 +36,8 @@ If record type is A...Z (upper case letter), packet can not be decoded correctly
 this record. It must be ignored.
 
 ### *n* - sequential packet number
+
+4 bytes in network order.
 
 Mostly needed to make signature to be different for PUBLISH packets with the same value. See Java ```TTR_PacketNumber``` class.
 
