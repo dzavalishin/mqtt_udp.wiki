@@ -1,5 +1,3 @@
-# Take a part!
-
 ## Test it
 
 Even running MQTT/UDP and giving feedback is a help. See and extend [[List of tested environments]].
@@ -10,7 +8,7 @@ We did it in a most popular languages, but there's much more.
 
 ## Write/tailor implementation for your platform
 
-Small hadware? RTOS? Please add binding!
+Small hadware? RTOS? Please add binding! Read about ARCH and GLUE in [C code directory](https://github.com/dzavalishin/mqtt_udp/tree/master/lang/c).
 
 ## Extend MQTT broker with MQTT/UDP support
 
