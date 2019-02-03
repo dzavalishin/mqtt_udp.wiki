@@ -6,7 +6,7 @@ MQTT/UDP tries to be compatible as far as it is possible with MQTT. Network byte
 
 Aside from UDP transport related modifications we add a (partial) [[MQTT/UDP message content specification]]
 
-There is possible addition to classic MQTT packet payload: [[Tagged Tail]]
+There is an addition to classic MQTT packet payload: [[Tagged Tail]]
 
 ## Packet types
 
@@ -22,17 +22,11 @@ In MQTT/UDP is used to request party to publish topic right now.
 
 Details: [[Packet type: SUBSCRIBE]]
 
-### Connect/ConnAck
-
-Next version is supposed to use CONNECT/CONNACK packet types for device discovery and configuration purposes, and packet format will possibly differ from MQTT.
-
-Details: [[Packet type: CONNECT/CONNACK]]
-
 ### Ping
 
-PING packets must, suuposedly, be implemented too. Current code does not support it.
+PINGREQ packet is used to find all working nodes.
 
-PINGREQ packet can be broadcast to find all the MQTT/UDP parties in the network. PINGRESP must be sent back directly to requesters' address.
+PINGRESP is sent by current protocol implementations as responce.
 
 Details: [[Packet type: PINGREQ/PINGRESP]]
 
