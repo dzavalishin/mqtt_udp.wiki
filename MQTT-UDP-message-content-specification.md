@@ -42,12 +42,14 @@ Also there is a sample [project for atmega](https://github.com/dzavalishin/smart
 Special topic names are defined for this pupose
 
 * `$SYS/conf/{MAC}/topic/{name}` - configurable topic name for node's data exchange
-* `$SYS/conf/{MAC}/net/mac` - node's MAC address, if it can be changed
-* `$SYS/conf/{MAC}/node/type` - node's type (software name, function, etc), R/O
-* `$SYS/conf/{MAC}/node/name` - Human-readable name of unit. `"Kichen climate control unit"
+* `$SYS/conf/{MAC}/net/mac` - Node's MAC address, if it can be changed
+* `$SYS/conf/{MAC}/node/soft` - Node software name, function, etc, R/O
+* `$SYS/conf/{MAC}/node/name` - Human-readable name of unit. `"Kichen climate control unit", R/W
 * `$SYS/conf/{MAC}/node/ver` - Software version and build time
+* `$SYS/conf/{MAC}/node/location` - Node location, "Living room"
+* `$SYS/conf/{MAC}/node/location` - Node uptime, "1d 2:32:12"
 
-Where {MAC} is MAC address hex string.
+Where {MAC} is MAC address hex string or other id.
 
 ### Communications example
 
