@@ -71,3 +71,5 @@ Enter correct parameter values and press
 
 Use [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/order32.png]] to request current values from node. If current value in entry field is different from setting active for node, [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/Folder-Delete32.png]] button will be available. Press it to revert to current active setting value. You will loose local modifications.
 
+See [[MQTT UDP message content specification]] for implementation details.
+
