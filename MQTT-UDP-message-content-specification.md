@@ -44,10 +44,10 @@ Special topic names are defined for this pupose
 * `$SYS/conf/{MAC}/topic/{name}` - configurable topic name for node's data exchange
 * `$SYS/conf/{MAC}/net/mac` - Node's MAC address, if it can be changed
 * `$SYS/conf/{MAC}/node/soft` - Node software name, function, etc, R/O
-* `$SYS/conf/{MAC}/node/name` - Human-readable name of unit. `"Kichen climate control unit", R/W
-* `$SYS/conf/{MAC}/node/ver` - Software version and build time
-* `$SYS/conf/{MAC}/node/location` - Node location, "Living room"
-* `$SYS/conf/{MAC}/node/location` - Node uptime, "1d 2:32:12"
+* `$SYS/conf/{MAC}/node/name` - Human-readable name of unit. "Kichen climate unit", R/W
+* `$SYS/conf/{MAC}/node/ver` - Software version and build time, R/O
+* `$SYS/conf/{MAC}/node/location` - Node location, "Living room", R/W
+* `$SYS/conf/{MAC}/node/location` - Node uptime, "1d 2:32:12", R/O
 
 Where {MAC} is MAC address hex string or other id.
 
