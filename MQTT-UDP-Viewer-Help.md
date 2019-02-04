@@ -56,3 +56,18 @@ Last button in a row, [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/m
 Top left toolbar button [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/tests32.png]] lets you create new topic row.
 
 Next to it is a topic search button [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/analysis32.png]], press it to find topics in a long list.
+
+# Remote configuration
+
+Some MQTT/UDP nodes implement remote configuration protocol. This interface used to work with such nodes.
+Press [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/surveys32.png]] toolbar button on main screen to open configuration window.
+
+If there is a node which supports passive remote configuration, this window will contain a tab with configuration items for that node.
+
+[[https://github.com/dzavalishin/mqtt_udp/blob/master/dox/TrafficViewerScreen_Feb2019.png|alt=RemoteConfig]]
+
+Enter correct parameter values and press 
+[[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/options32.png]] toolbar button to send all parameters to node. You can also send settings item by item pressing corresponding button next to the item you want to send.
+
+Use [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/order32.png]] to request current values from node. If current value in entry field is different from setting active for node, [[https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/tools/viewer/icons/Folder-Delete32.png]] button will be available. Press it to revert to current active setting value. You will loose local modifications.
+
