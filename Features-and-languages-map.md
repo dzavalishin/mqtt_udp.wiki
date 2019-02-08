@@ -4,15 +4,15 @@ to all languages, though.
 
 Here is a table of new things that exist not in all languages.
 
-|   Feature     |     Java      |    Python     |       C       |      Lua      |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Public package|  No           | Yes           | Won't?        | Yes           |
-| TTRs          |  Yes          | Soon          | No            | Won't?        |
-| Signature     |  Yes          | Soon          | No            | Won't?        |
-| Throttling    |  Yes          | Yes           | Yes (simple)  | Won't?        |
-| QoS           |  No           | No            | No            | No            |
-| Multicast     |  No           | No            | No            | No            |
-| Config        |  No           | No            | No            | No            |
+|   Feature     |     Java      |    Python     |       C       |       Lua       |
+| ------------- | ------------- | ------------- | ------------- | --------------- |
+| Public package|  No           | Yes           | Won't?        | Yes             |
+| TTRs          |  Yes          | Soon          | No            | Won't?          |
+| Signature     |  Yes          | Soon          | No            | Won't?          |
+| Throttling    |  Yes          | Yes           | Yes (simple)  | Won't?          |
+| QoS           |  No           | No            | No            | No              |
+| Multicast     |  No           | No            | No            | No              |
+| Config        |  Yes          | Client        | Client        | Client (simple) |
 
 Lua implementation is supposed to be very simple to run on low memory devices. 
 NodeMCU is supposed to be minimal hardware level.
