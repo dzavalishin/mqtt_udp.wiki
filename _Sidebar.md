@@ -4,6 +4,7 @@
 ***
 
 * [[If you want to help MQTT/UDP project]]
+* [[Features and languages map]]
 * [[List of tested environments]]
 
 ***
