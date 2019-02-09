@@ -10,11 +10,11 @@ Here is a table of new things that exist not in all languages.
 | TTRs             |  Yes          | Soon          | No            | Won't?          |
 | Signature        |  Yes          | Soon          | No            | Won't?          |
 | Throttling       |  Yes          | Yes           | Yes (simple)  | Won't?          |
-| QoS              |  No           | No            | No            | No              |
-| Multicast        |  No           | No            | No            | No              |
 | Passive RConfig  |  Yes          | Client        | Client        | Client (simple) |
 | Active RConfig   |  Yes          | No            | No            | No              |
 | Err handler      |  Yes          | Yes           | Yes           | Won't?          |
+| QoS              |  No           | No            | No            | No              |
+| Multicast        |  No           | No            | No            | No              |
 
 Lua implementation is supposed to be very simple to run on low memory devices. 
 NodeMCU is supposed to be minimal hardware level.
