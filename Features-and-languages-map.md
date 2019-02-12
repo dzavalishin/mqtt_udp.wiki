@@ -8,7 +8,7 @@ Here is a table of new things that exist not in all languages.
 | ---------------- | ------------- | ------------- | ------------- | --------------- |
 | Public package   |  No           | Yes           | Won't?        | Yes             |
 | TTRs             |  Yes          | Soon          | No            | Won't?          |
-| Signature        |  Yes          | Soon          | No            | Won't?          |
+| Signature        |  Yes          | Send          | Yes           | Won't?          |
 | Throttling       |  Yes          | Yes           | Yes (simple)  | Won't?          |
 | Passive RConfig  |  Yes          | Client        | Client        | Client (simple) |
 | Active RConfig   |  Yes          | No            | No            | No              |
