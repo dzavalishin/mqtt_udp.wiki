@@ -8,6 +8,8 @@ Specific for MQTT/UDP is:
 * [[MQTT/UDP message content specification]] including remote config spec.
 * [[Tagged Tail]] packet structure extension
 
+![](https://raw.githubusercontent.com/dzavalishin/mqtt_udp/master/dox/source/illustrations/PacketStructure.svg)
+
 ## Packet types
 
 ### Publish
