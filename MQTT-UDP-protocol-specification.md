@@ -14,13 +14,13 @@ Specific for MQTT/UDP is:
 
 ### Publish
 
-Current implementation uses only PUBLISH (0x30) packet type. Packet format is just the same as in MQTT. Flag bits as of now supposed to be zero. It is possible though to use QoS flags as a request for destination to send PUBACK packet back to acknowledge communication. This way some more reliable communication can be established.
+Packet format is just the same as in MQTT, but packet identifier field. Flag bits as of now are supposed to be zero. It is possible though to use QoS flags as a request for destination to send PUBACK packet back to acknowledge communication. This way some more reliable communication can be established.
 
 Details: [[Packet type: PUBLISH]]
 
 ### Subscribe
 
-In MQTT/UDP is used to request party to publish topic right now.
+In MQTT/UDP SUBSCRIBE packet is used to request other party to publish topic right now.
 
 Details: [[Packet type: SUBSCRIBE]]
 
