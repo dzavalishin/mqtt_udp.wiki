@@ -18,7 +18,7 @@ It would be nice if all brokers will support MQTT/UDP out of the box. Of course,
 
 Again, it is better to have native support everywhere. 
 
-## implement gateway to other IoT/Smart Home protocol
+## Implement gateway to other IoT/Smart Home protocol
 
 For example, connector to OpenHAB seems to be an obvious need.
 
